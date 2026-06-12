@@ -1,0 +1,6 @@
+{
+  "name": "COVID-19 Data Dashboard Project",
+  "description": "An interactive COVID-19 Data Analyst Dashboard showcasing data preprocessing, SQL queries, Excel tracking, and an interactive Streamlit-style workspace with an built-in AI Data Analyst chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
